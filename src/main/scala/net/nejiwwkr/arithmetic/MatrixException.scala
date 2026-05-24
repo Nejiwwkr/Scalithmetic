@@ -1,0 +1,6 @@
+package net.nejiwwkr.arithmetic
+
+sealed trait MatrixException
+case object NonDiagonalizableException extends MatrixException
+case object SingularException extends MatrixException
+case object SyntaxException extends MatrixException
